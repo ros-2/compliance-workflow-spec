@@ -79,18 +79,23 @@ Compliant implementations MUST:
 
 ## 3. Report artefact
 
-Each completed check produces:
+Each completed check produces a **PDF report** rendered from a deterministic
+template, containing:
 
-- A **PDF report** rendered from a deterministic template, containing:
-  - Firm name, registration number, branding
-  - Engineer name, mobile number (E.164), date and time of completion
-  - Each field's label, value and any attached media (rendered inline)
-  - A SHA-256 hash of the underlying JSON record, printed in the footer
-- A **JSON sidecar** with the raw structured record, embedded in the PDF as
-  an attachment per ISO 32000-1 §7.11
+- Firm name, registration number, branding
+- Engineer name, mobile number (E.164), date and time of completion
+- Each field's label, value and any attached media (rendered inline)
 
-The hash makes the report tamper-evident: any third party can re-render the
-PDF from the JSON and compare hashes.
+The specification reserves space for two additional features that are not
+required in v0.1 implementations and are not yet present in the reference
+implementation:
+
+- A SHA-256 hash of the underlying JSON record, printed in the report footer
+  (intended to make the report tamper-evident).
+- A JSON sidecar with the raw structured record, embedded in the PDF as an
+  attachment per ISO 32000-1 §7.11.
+
+Both are tracked as open questions for v0.2.
 
 ## Compliance levels
 
