@@ -1,6 +1,6 @@
 # The Quickler Format for Field Compliance Reports
 
-**Version 0.1 — April 2026**
+**Version 0.1, April 2026**
 **Maintained by:** [Quickler Ltd](https://quickler.co/), Scotland
 **Contact:** philip@quickler.co
 **License:** [CC-BY-4.0](LICENSE)
@@ -23,11 +23,11 @@ This document is a working draft. Comments and pull requests are welcome.
 
 The format covers three things:
 
-1. **The check definition** — what the engineer is asked
-2. **The capture conversation** — how the engineer responds
-3. **The report artefact** — the PDF or JSON the office and third parties receive
+1. **The check definition**: what the engineer is asked
+2. **The capture conversation**: how the engineer responds
+3. **The report artefact**: the PDF or JSON the office and third parties receive
 
-It does not cover scheduling, pricing or how engineers are dispatched — those
+It does not cover scheduling, pricing or how engineers are dispatched; those
 are the vendor's problem.
 
 ## 1. Check definition
@@ -39,7 +39,7 @@ A *check* is a JSON object describing one repeated process. Example:
   "id": "weekly-van-check-2026-04",
   "name": "Weekly van check",
   "owner": {
-    "firm": "Ethos Safety Ltd",
+    "firm": "Example Trades Ltd",
     "firm_id": "GB-CH-12345678"
   },
   "fields": [
@@ -54,12 +54,12 @@ A *check* is a JSON object describing one repeated process. Example:
 
 ### Field types
 
-- `text` — free text
-- `boolean` — yes / no
-- `number` — numeric (whole or decimal)
-- `photo` — one or more JPEG/HEIC images
-- `voice` — one audio clip; transcribed automatically
-- `signature` — captured as an SVG path or PNG
+- `text`: free text
+- `boolean`: yes / no
+- `number`: numeric (whole or decimal)
+- `photo`: one or more JPEG/HEIC images
+- `voice`: one audio clip; transcribed automatically
+- `signature`: captured as an SVG path or PNG
 
 ## 2. Capture conversation
 
@@ -74,7 +74,7 @@ Compliant implementations MUST:
   "skip" or "n/a")
 - Allow the engineer to correct a previous answer at any time before
   finalisation, by sending the field name and a new value
-- Respect WhatsApp's 24-hour session window — pre-approve a Meta Business
+- Respect WhatsApp's 24-hour session window; pre-approve a Meta Business
   template for any conversation that may span longer
 
 ## 3. Report artefact
@@ -96,32 +96,27 @@ PDF from the JSON and compare hashes.
 
 A vendor can claim:
 
-- **Quickler-Format Capture** — supports section 1 and section 2
-- **Quickler-Format Reporting** — supports section 3
-- **Quickler-Format Full** — supports all three
+- **Quickler-Format Capture**: supports section 1 and section 2
+- **Quickler-Format Reporting**: supports section 3
+- **Quickler-Format Full**: supports all three
 
 ## Reference implementation
 
-Quickler Ltd publishes a reference implementation:
-
-- Capture: https://github.com/ros-2/quickler-engine
-- Reporting: same repository, `lib/report/`
-
-The reference is permissively licensed for non-commercial review. Commercial
-use of the Quickler-Format mark requires a free conformance declaration to
+A reference implementation is maintained by Quickler Ltd. To request access
+or discuss commercial use of the Quickler-Format mark, email
 philip@quickler.co.
 
 ## Conformance declarations
 
 Vendors implementing the format are listed here once a declaration is filed:
 
-- _None yet — be the first._
+- _None yet; be the first._
 
 ## Open questions for v0.2
 
 - Schema for non-photo evidence (CAD files, IFC models)
 - Multi-engineer sign-off (one capture, two engineers attesting)
-- Localisation beyond English (Welsh, Gaelic, Polish — common UK trades
+- Localisation beyond English (Welsh, Gaelic, Polish, common UK trades
   languages)
 
 ## Contributing
@@ -138,4 +133,4 @@ links) can go straight to a PR.
 ---
 
 © 2026 Quickler Ltd. Spec released under [CC-BY-4.0](LICENSE). Forks and
-derivative formats welcome — please cite the source.
+derivative formats welcome; please cite the source.
