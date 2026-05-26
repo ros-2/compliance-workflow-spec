@@ -1,0 +1,19 @@
+{
+  "id": "eicr-domestic-2026-05",
+  "name": "EICR — Domestic, single consumer unit",
+  "owner": {
+    "firm": "Example Electrical Ltd",
+    "firm_id": "GB-CH-87654321"
+  },
+  "fields": [
+    { "key": "address",          "label": "Property address",                "type": "text",      "required": true },
+    { "key": "earthing",         "label": "Earthing arrangement (TN-S/TN-C-S/TT)", "type": "text", "required": true },
+    { "key": "main_bonding",     "label": "Main protective bonding present and correct?", "type": "boolean", "required": true },
+    { "key": "consumer_unit",    "label": "Photo of consumer unit",          "type": "photo",     "required": true },
+    { "key": "rcd_test_ms",      "label": "RCD trip time (ms) at IΔn",       "type": "number",    "required": true },
+    { "key": "rcd_test_x5",      "label": "RCD trip time (ms) at 5x IΔn",    "type": "number",    "required": true },
+    { "key": "circuit_observations", "label": "Per-circuit observations",    "type": "text",      "required": true },
+    { "key": "codes",            "label": "Any C1, C2, C3 or FI codes? Describe.", "type": "text", "required": false },
+    { "key": "electrician_sig",  "label": "Electrician signature",           "type": "signature", "required": true }
+  ]
+}

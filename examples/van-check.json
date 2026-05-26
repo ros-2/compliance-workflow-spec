@@ -1,0 +1,15 @@
+{
+  "id": "weekly-van-check-2026-04",
+  "name": "Weekly van check",
+  "owner": {
+    "firm": "Ethos Safety Ltd",
+    "firm_id": "GB-CH-12345678"
+  },
+  "fields": [
+    { "key": "tyres",        "label": "Tyres OK?",        "type": "boolean", "required": true },
+    { "key": "lights",       "label": "Lights working?",  "type": "boolean", "required": true },
+    { "key": "fluid_levels", "label": "Fluid levels OK?", "type": "boolean", "required": true },
+    { "key": "odometer",     "label": "Odometer photo",   "type": "photo",   "required": true },
+    { "key": "fault_notes",  "label": "Any fault?",       "type": "text",    "required": false }
+  ]
+}
