@@ -2,7 +2,7 @@
 
 **Version 0.1, April 2026**
 **Maintained by:** [Quickler Ltd](https://quickler.co/), Scotland
-**Contact:** philip@quickler.co
+**Contact:** hello@quickler.co
 **License:** [CC-BY-4.0](LICENSE)
 **Canonical URL:** https://quickler.co/pages/quickler-format-spec.html
 
@@ -109,7 +109,7 @@ A vendor can claim:
 
 A reference implementation is maintained by Quickler Ltd. To request access
 or discuss commercial use of the Quickler-Format mark, email
-philip@quickler.co.
+hello@quickler.co.
 
 ## Conformance declarations
 
